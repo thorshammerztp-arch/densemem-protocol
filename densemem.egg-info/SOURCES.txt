@@ -1,0 +1,6 @@
+pyproject.toml
+densemem.egg-info/PKG-INFO
+densemem.egg-info/SOURCES.txt
+densemem.egg-info/dependency_links.txt
+densemem.egg-info/requires.txt
+densemem.egg-info/top_level.txt
